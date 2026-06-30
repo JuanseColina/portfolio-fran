@@ -1,0 +1,35 @@
+
+
+# Exclude development files
+node_modules/
+.git/
+.gitignore
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Exclude build artifacts
+.next/
+out/
+build/
+dist/
+
+# Exclude documentation
+README.md
+*.md
+
+# Exclude backup files
+*.backup
+*.bak
+*.tmp
+
+# Exclude IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Exclude OS files
+.DS_Store
+Thumbs.db
